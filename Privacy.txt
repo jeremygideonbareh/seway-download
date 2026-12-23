@@ -1,0 +1,63 @@
+Seway • Privacy notice
+Windows desktop, Android and web remote • 23 December 2026
+
+Your choices
+Novark supplies Seway. The desktop app keeps a local workspace. You can work without joining a team or connecting an AI account. Seway does not automatically upload your projects to Novark. If you choose a relay operated by Novark, the relay information below applies. The app has no advertising or usage analytics service. This notice covers the standard Windows build for adults aged 18 or older in India.
+
+Local records
+Seway saves settings, project and chat history, pending replies, local snapshots, team keys and private drafts so you can resume work. It also records the document fingerprint, app version and time of your acknowledgement. Private records use Windows user-account protection. This cannot protect an unlocked session from other software running as you. Exported files, reports, repositories and clipboard contents may be readable by others. Clipboard sync can copy them to another device.
+
+Unsent edits to a project goal, assignment or revised answer are saved locally for recovery. Instructions and project role choices are saved with a nonempty goal. A recent change may be lost before the next save. Successful submission or discarding the edit clears the saved draft on the next successful save. A lost reply can leave a recoverable copy after the team has received the change. Review the current task before reusing the text.
+
+Research and checks
+Opening a public page contacts that site from your device. Search sends your terms to Wikipedia. These services can see your network address and request. The reader does not import your usual browser profile. Page tabs and unsent selections stay in memory. Avoid entering secrets, personal information or private links. Public pages can contain inaccurate or misleading instructions.
+
+You choose whether to share a selection. A temporary selection travels through the team host to one viewer for up to a minute. Ending the share stops further retrieval. Previously received text may remain visible briefly, and recipients can keep copies. Pinned sources, submitted evidence, review plans and decisions are team records. The host has access to the full project even when the app conceals an answer pending a review plan. Sending an excerpt or asking for a second opinion can disclose project text and evidence to the selected AI provider.
+
+Checking tools runs local version checks and a sample reader test. Choosing to share reports your selected tools, versions and availability to the team. Availability expires after ten minutes. A record can remain in the project. Withdrawing a tool stops future assignments that require it. It cannot cancel a request that has already reached a provider.
+
+Teams and connections
+Creating or joining a team shares your display name and membership with the host. Members can see listed tools and model details, tasks, shared prompts, votes, chat, submitted answers, notes and retained history. A host can turn a message into a requirement or team note and include it in later AI prompts. Host devices keep the current project and up to eight earlier projects per team. Up to eight replaced answers per project are retained for review. Members keep local snapshots for offline access. Replies you queue can send automatically when the same assignment is available. Forgetting membership clears its local snapshot, saved team drafts and queue. Leaving, removal or deleting a note cannot erase another person’s copy.
+
+Ask the host for their contact, purpose and retention period before joining. Verify who has access. Use Same Wi-Fi to connect on a local network. Online connections use Iroh. Peers can learn network addresses. Shared n0 relays help connect devices and can carry encrypted traffic. They can observe device identifiers, network addresses, timing and traffic volume. Reopening a saved membership can reconnect. An optional private relay can authenticate hosts and see identifiers and delivery metadata. Ask its operator about logs, backups, location and deletion before choosing it. Providers and relays may process data outside India.
+
+Phone and web remote control
+Remote control starts off. Turning it on connects to the public iroh relay and discovery services described above. Paired phones can view and delete private chats, choose providers and folders already selected on the computer, send messages and attachments, change access levels and approve actions. These requests use your computer's provider accounts and can incur charges. Queued messages can run after your phone disconnects.
+
+Team access is a separate switch for each paired device. It permits viewing the open team and workspace, posting messages, voting, reassigning jobs, editing work and running solo plans as you. Goals, assignments and answers may be shared with participating peers or model providers. Revoking access prevents new commands. Work already started may continue.
+
+Optional web alerts store a push subscription on your computer. The browser's push service sees connection details and timing. Seway sends an empty alert without chat content. The notification can show on your lock screen. Disable it in Computers or remove the pairing on Windows.
+
+Voice messages use the microphone only after you tap Speak and until you stop, cancel or reach three minutes. Seway sends the recording to Codex or Antigravity through your own signed-in account to turn it into text. If the chat uses another provider, Seway asks you to choose first. A phone sends its recording to your computer over the same encrypted connection. Seway deletes its copy after use, or when you cancel. The provider's own terms and retention apply. Transcription uses your plan's allowance and can incur charges.
+
+Keep pairing links private. Compare both codes before allowing a phone. The Android app keeps a device key, computer names and chat preferences in its private storage. Anyone with access to the unlocked phone can act as you. Android notifications can show that a chat finished, failed or needs approval. Files sent from the phone are stored on your computer. Seway checks for phone attachment folders older than seven days when remote control starts and tries to remove them. Providers may keep their own copies.
+
+The web version loads its code from Cloudflare Pages. Cloudflare receives normal web requests including your IP address. The web app stores computer names and preferences locally. It wraps the device key using a non-exportable browser key in IndexedDB. Code served by that website can still use your pairing. Only install the official site. Camera scanning happens locally. Clearing website data may require pairing again.
+
+Remove a lost phone in Settings under Phone. Turning remote control off disconnects phones but remembers pairings. A phone that has been inactive for 30 days must pair again. Removing access does not undo completed actions or stop work already sent.
+
+Personal AI and integrations
+Seway checks installed clients and may ask them for sign-in status. Responses can contain identifiers. Seway uses a short status and discards raw status responses. Check limits asks supported clients for account usage. Displayed balances stay in memory. Sign in or out in the provider’s app. Installation links open provider sites. On direct builds you may choose to install a client using a package manager.
+
+Private prompts go to the provider or local model you choose. Enabling recent context can add up to eight earlier messages, including other providers’ replies. Linking a model enables this context when you select it in that chat, including after you reopen it. Private chat runs your installed client in the background. It can start, and contact its provider to check your account, while you type. Your text is sent when you choose Send.
+
+With tools on, the client loads your own settings, plugins, skills, hooks and MCP servers, as it does outside Seway. It can read files on your computer and send what it reads to its provider. Seway asks before changes and commands unless you already allowed them in that client or chose Edit files or Autonomous. For a single autonomous goal, Seway accepts one-time tool requests automatically, including commands, changes outside the folder and enabled integrations. Work may be delegated and provider charges may apply. In Solo planning, Autonomous can send your goal to listed models and connected teammates and return parts of their drafts to the lead for review. The client saves these sessions in its own history. Deleting a chat in Seway does not delete them.
+
+A goal that works by itself starts only when you press Start, and only with Codex. Until it finishes, or you press Pause, Codex edits files and runs commands without asking you each time. Codex's own sandbox limits those changes to a separate copy of your project and gives the commands no internet. It does not limit reading. Codex can read other files that your Windows account can open, and what it reads can be sent to OpenAI under your account. Your project changes only when you press Put it in my project. Do not start such a goal on a computer that holds files you may not share with that provider.
+
+Seway reads the MCP servers set up in Codex, Claude Code, Antigravity and OpenCode, and offers them to your other clients. Their addresses, commands and keys stay in memory in Seway and are passed to the client you use. Turn off a server in the tools menu to stop sharing it.
+
+Helper models are off until you turn them on. The main model then chooses text to send to the helpers you ticked, which can belong to other providers. That text can include parts of your files or conversation.
+
+With tools off, Codex, Claude Code and OpenCode are asked not to keep the session. Antigravity saves one, and Seway asks it to delete that conversation after the reply. A copy can remain if deletion fails or Seway closes first. A local handoff lets a client request an assignment and return a draft through a temporary local connection for up to 15 minutes. Review permissions in the client. Browser handoffs use the clipboard. Team AI calls can include the task, instructions, model selection and project context. Only enable calls you authorise. Close the session or turn off automatic calls to stop new requests. Work already sent may continue.
+
+Allowing private AI forks lets teammates save that message and your display name in their own private chats and send it to their selected providers. Sending a fork saves a fixed team excerpt. Later requests with context enabled can include that excerpt. Turning off team sharing cannot recall existing copies or requests.
+
+API keys you enter are held for the session unless you choose to save them with your model list. Use Forget saved models to remove saved credentials. Environment keys stay under your control. A local client may retain separate files, history or logins. If you enable an integration, the selected service, such as Slack, Linear, Asana or GitHub, can receive the content and identifiers needed for the requested action. Review destinations and access before using them. Those services apply their own retention and billing rules.
+
+Retention, removal and requests
+Local records normally remain until you delete them or remove the workspace. Delete individual private chats in Seway. Ask your host to correct, export or delete shared contributions and ask recipients to remove copies. Delete reports, exports and backups separately. To stop further use, disconnect teams and services, revoke keys and stop using the app. Closing the window alone preserves local work.
+
+Back up anything you need before removal. Direct installations keep the workspace in %LOCALAPPDATA%\StudioMesh. After closing all versions, deleting this folder permanently removes local work across versions. Removing only the direct application leaves that data in place. Store installations use separate package data. Removing or resetting the Store app can erase its data. A temporary handoff directory may remain under your Windows profile if Seway closes unexpectedly.
+
+For access, correction, erasure, withdrawal, nomination, support or grievances, email novark@novarkstudio.in. Describe the request without including passwords, keys, invite links or private project contents. Novark receives the email address and details you send to handle your request. Contact the host or provider for records they control. Novark cannot remotely erase files on someone else’s computer. You may also seek redress from the competent authority as provided by applicable law.
