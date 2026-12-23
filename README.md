@@ -6,7 +6,7 @@ A free Windows app by [Novark](https://novarkstudio.in/seway/) for working with 
 
 New here? The [Seway guide](https://novarkstudio.in/seway/guide/) shows each step.
 
-This is a preview for adults (18+) in India. This page holds the downloads. The source code is not published here.
+This is a preview for adults (18+) in every country. Codex works only [where OpenAI offers ChatGPT](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries). This page holds the downloads. The source code is not published here.
 
 ## What happens with a goal
 
@@ -25,11 +25,13 @@ If something cannot be reached, Seway says so and shows what is missing and why.
 
 Chats also work with Claude Code, Google Antigravity and OpenCode, each with your own account.
 
+The app is in English. You can write goals in your own language. Arabic, Hebrew and Hindi are not laid out properly on screen yet, but the AI gets them exactly as you typed them.
+
 ## Good to know
 
 - While it works by itself, Codex can change files only in its own copy and has no internet for its commands. It **can read** files on your computer, and what it reads can be sent to OpenAI.
 - The installer is not signed yet, so Windows may show a warning. Download it only from here or from novarkstudio.in and keep your security settings on.
-- To check a file, compare it with `Seway-0.27.0-SHA256.txt` of the release: `Get-FileHash .\Seway-0.27.0-Setup-x64.exe`
+- To check a file, compare it with `Seway-0.27.1-SHA256.txt` of the release: `Get-FileHash .\Seway-0.27.1-Setup-x64.exe`
 
 [Terms](Terms.txt) · [Privacy](Privacy.txt) · [Licences of the parts it uses](ThirdPartyNotices.txt)
 
