@@ -4,6 +4,8 @@ A free Windows app by [Novark](https://novarkstudio.in/seway/) for working with 
 
 **[Download Seway for Windows](https://github.com/jeremygideonbareh/seway-download/releases/latest)** (64-bit)
 
+New here? The [Seway guide](https://novarkstudio.in/seway/guide/) shows each step.
+
 This is a preview for adults (18+) in India. This page holds the downloads. The source code is not published here.
 
 ## What happens with a goal
@@ -17,7 +19,7 @@ If something cannot be reached, Seway says so and shows what is missing and why.
 
 ## What you need
 
-- 64-bit Windows and Git
+- 64-bit Windows and Git, and a project folder that uses Git with at least one commit
 - [Codex](https://developers.openai.com/codex/), signed in with your own ChatGPT account. Your plan's limits apply.
 - A project you have backed up
 
