@@ -31,7 +31,7 @@ The app is in English. You can write goals in your own language. Arabic, Hebrew 
 
 - While it works by itself, Codex can change files only in its own copy and has no internet for its commands. It **can read** files on your computer, and what it reads can be sent to OpenAI.
 - The installer is not signed yet, so Windows may show a warning. Download it only from here or from novarkstudio.in and keep your security settings on.
-- To check a file, compare it with `Seway-0.27.1-SHA256.txt` of the release: `Get-FileHash .\Seway-0.27.1-Setup-x64.exe`
+- To check a file, compare it with `Seway-0.28.0-SHA256.txt` of the release: `Get-FileHash .\Seway-0.28.0-Setup-x64.exe`
 
 [Terms](Terms.txt) · [Privacy](Privacy.txt) · [Licences of the parts it uses](ThirdPartyNotices.txt)
 
